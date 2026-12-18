@@ -1,5 +1,14 @@
 [
   {
+    "id": "new-zealand",
+    "file": "new-zealand.md",
+    "title": "华润万家——新西兰介绍",
+    "date": "2026-12-18",
+    "tag": "Notes",
+    "category": "博客",
+    "excerpt": "如果你既不想学法语，又不想把自己的命运交给抽签，那么不妨考虑一下这个位于南太平洋的岛国。"
+  },
+  {
     "id": "jie-shao",
     "file": "jie-shao.md",
     "title": "华润万家——加拿大介绍",
