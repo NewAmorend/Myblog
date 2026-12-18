@@ -1,5 +1,14 @@
 [
   {
+    "id": "australia",
+    "file": "australia.md",
+    "title": "华润万家——澳大利亚介绍",
+    "date": "2026-12-18",
+    "tag": "Notes",
+    "category": "博客",
+    "excerpt": "假如你已经做好了在国内卷四年绩点、刷三百道力扣、找三段实习的准备，那么有没有可能，把这些努力换个地方兑现？"
+  },
+  {
     "id": "new-zealand",
     "file": "new-zealand.md",
     "title": "华润万家——新西兰介绍",
