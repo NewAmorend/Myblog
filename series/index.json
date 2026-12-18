@@ -1,1 +1,8 @@
-[]
+[
+  {
+    "id": "huarun-wanjia",
+    "title": "华润万家",
+    "description": "写给中国大陆高校工科和计算机专业学生的五眼联盟润学指南。从本科期间的准备聊到留学预算、毕业求职和申请永居，看看五个国家各有哪条路值得走。",
+    "chapters": ["jie-shao", "new-zealand", "australia", "uk", "usa"]
+  }
+]
