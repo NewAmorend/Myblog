@@ -26,7 +26,7 @@ main:focus { outline: none; }
 .home-entries { display: flex; flex-wrap: wrap; gap: 12px 32px; margin-top: 40px; font-size: 18px; }
 .home-entries a { text-decoration: underline; }
 .home-bottom { margin-top: 72px; display: flex; align-items: center; justify-content: space-between; gap: 24px; font-size: 14px; color: var(--muted); }
-.profile-links { display: flex; gap: 20px; }
+.profile-links { display: flex; flex-wrap: wrap; gap: 12px 20px; }
 .profile-links a { text-decoration: none; }
 .reading-controls { display: flex; gap: 18px; align-items: center; flex-shrink: 0; }
 .reading-controls button { border: 0; padding: 8px 0; background: none; font-size: 13px; color: var(--muted); min-height: 40px; }
